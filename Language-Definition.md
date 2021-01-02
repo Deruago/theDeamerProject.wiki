@@ -126,3 +126,9 @@ Abstractions are high level constructs that modify objects in varies places. Abs
 / Abstractions are in the form: [Abstraction name]:
 IGNORE: LEFT_BRACKET [{]
 ```
+
+## How to retrieve a LD from a LD-Builder?
+The LD-Builders have specific functions to retrieve the object they were building:
+```cpp
+auto language_definition = language_definition_builder.GetLanguageDefinition();
+```
