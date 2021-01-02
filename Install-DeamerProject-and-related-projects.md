@@ -15,6 +15,12 @@ When you install other projects related to Deamer, it is recommended to first in
    cd ./Deamer
    sudo make install
    ```
+### Lexer/Parser generation
+By default Deamer will generate flex lexers and bison++ parsers. So you should install those too:
+```bash
+sudo apt install flex
+sudo apt install bison++
+```
 
 ## Install DLDL (LD Lang)
 1. ```bash
