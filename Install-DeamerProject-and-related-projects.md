@@ -15,7 +15,7 @@ When you install other projects related to Deamer, it is recommended to first in
 
 3. ```bash
    cd ./Deamer
-   sudo make install # This compiles the library, but does not put it in system header directory.
+   sudo make install
    ```
 ### Compile the library and put it in system dirs
 
