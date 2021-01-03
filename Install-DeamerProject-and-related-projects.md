@@ -11,9 +11,17 @@ When you install other projects related to Deamer, it is recommended to first in
    git clone https://github.com/Deruago/theDeamerProject.git
    cd ./theDeamerProject
    ```
+### Compile the library
+
 3. ```bash
    cd ./Deamer
-   sudo make install
+   sudo make install # This compiles the library, but does not put it in system header directory.
+   ```
+### Compile the library and put it in system dirs
+
+3. ```bash
+   cd ./Deamer
+   sudo make install_into_system_dirs # headers goes to: "/usr/include/Deamer/", library goes to: "/usr/lib/Deamer/"
    ```
 ### Lexer/Parser generation
 By default Deamer will generate flex lexers and bison++ parsers. So you should install those too:
@@ -31,6 +39,13 @@ sudo apt install bison++
    git clone https://github.com/Deruago/DLDL.git
    cd ./DLDL
    ```
+### Compile the executable
+
 3. ```bash
    sudo make install
+   ```
+### Compile the executable and put it in the "bin/" directory
+
+3. ```bash
+   sudo make install_and_put_in_bin_dir # puts executable at: "/bin/DLDL"
    ```
