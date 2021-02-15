@@ -2,33 +2,32 @@ Currently DeamerProject exists of 2 public projects: [Deamer](https://github.com
 
 When you install other projects related to Deamer, it is recommended to first install "Deamer (compiler generator)", as most other projects rely upon it.
 
-## Install Deamer (compiler generator) 
-1. ```bash
-   mkdir DeamerProject
-   cd ./DeamerProject
-   ```
-2. ```bash
-   git clone https://github.com/Deruago/theDeamerProject.git
-   cd ./theDeamerProject
-   ```
-### Compile the library
+DeamerProject isn't primarily developed for Windows systems, so this documentation will only target linux devices. If you do want to install this on a Windows device, look at WSL and try doing this tutorial in WSL.
 
-3. ```bash
-   cd ./Deamer
-   sudo make install
-   ```
-### Compile the library and put it in system dirs
+## Prerequisites
+DeamerProject uses cmake for building its source code, building and running the tests, and install the project.
+It is thus required to install cmake on your device, information about installing cmake can be found [here](https://cmake.org/install/).
 
-3. ```bash
-   cd ./Deamer
-   sudo make install_into_system_dirs # headers goes to: "/usr/include/Deamer/", library goes to: "/usr/lib/Deamer/"
-   ```
-### Lexer/Parser generation
-By default Deamer will generate flex lexers and bison++ parsers. So you should install those too:
+If you want to generate compilers, it is recommended to also install the target generators, e.g. if you want to generate a compiler using flex and bison, then you are required to have flex and bison installed.
+
+### Installing flex and bison
+By default Deamer will generate flex lexers and bison++ parsers. So it is recommended that you install those too:
 ```bash
 sudo apt install flex
 sudo apt install bison++
 ```
+
+## Install Deamer (compiler generator) 
+1. ```bash
+   git clone --recursive https://github.com/Deruago/theDeamerProject.git
+   cd ./theDeamerProject/Deamer
+   ```
+2. ```bash
+   mkdir build
+   cd ./build
+   cmake ..
+   sudo cmake --build . --target install
+   ```
 
 ## Install DLDL (LD Lang)
 1. ```bash
