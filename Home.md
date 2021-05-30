@@ -1,11 +1,7 @@
 Welcome to the theDeamerProject wiki!
 
-The wiki is used to help new and existing users, to know more about how to use Deamer and related projects. It contains: tutorials, examples and information.
+This wiki currently only contains partial documentation of Deamer v1. It is thus not very useful to read through this.
 
-The page ["how to start?"](https://github.com/Deruago/theDeamerProject/wiki/How-to-start%3F) can help new users to set up everything.
-
-If you find some bugs or incorrect information in the page, feel free to report them.
-
-
-_____
-Note: DeamerProject is not yet completely released (only pre release), there can still be some crucial bugs, or features not supported. If you want to know what features are supported go to [this page](https://github.com/Deruago/theDeamerProject/wiki/Currently-supported-features):
+If you want more information the following repo's can help:
+- The example repo: https://github.com/Deruago/theDeamerProject
+- The documentation repo: (To be added)
