@@ -4,4 +4,4 @@ This wiki currently only contains partial documentation of Deamer v1. It is thus
 
 If you want more information the following repo's can help:
 - The example repo: https://github.com/Deruago/DeamerExamples
-- The documentation repo: (To be added)
+- The documentation repo: https://github.com/Deruago/DeamerDocumentation
